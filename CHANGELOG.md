@@ -5,6 +5,8 @@ Este arquivo segue o formato Keep a Changelog e o versionamento semântico (SemV
 ## [Unreleased]
 
 ### Added
+- Projeto `matriz-transicao` (Matriz de Transição) em andamento, com documentação parcial.
+- Projeto `matriz-transicao` (Matriz de Transição) em andamento, com documentação parcial.
 - Projeto `admissao-web` (Admissão Web) em andamento, com documentação completa.
 - Projeto `cnab` (CNAB, remessa CAIXA) em produção, com documentação completa.
 - Projeto `notion-questor-vidas` (Sincronização de Vidas) em produção, com documentação completa.

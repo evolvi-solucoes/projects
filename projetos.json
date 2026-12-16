@@ -1,6 +1,6 @@
 {
   "organizacao": "evolvi-solucoes",
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-12-16",
   "areas": ["Financeiro", "Fiscal", "Departamento Pessoal", "Integração", "Infraestrutura", "Gestão", "Sucesso do Cliente", "Contábil"],
   "projetos": [
     {
@@ -595,6 +595,20 @@
       "documentacao": "completa",
       "publicado": true,
       "atualizado_em": "2026-11-26"
+    },
+    {
+      "id": "matriz-transicao",
+      "nome": "Matriz de Transição",
+      "repositorio": "https://github.com/evolvi-solucoes/matriz-transicao",
+      "resumo": "O cliente envia à ConPlus os documentos da transição contábil por um link próprio, e a equipe acompanha, confere e baixa tudo num painel único. A equipe recebe aviso quando o cliente envia o formulário.",
+      "area": "Sucesso do Cliente",
+      "situacao": "andamento",
+      "execucao": "Serviço",
+      "roda_em": ["cloudflare"],
+      "minutos_mes": null,
+      "documentacao": "parcial",
+      "publicado": true,
+      "atualizado_em": "2026-12-16"
     }
   ]
 }
