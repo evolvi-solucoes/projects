@@ -175,7 +175,9 @@ function filtrar() {
   return projetos.filter((projeto) => {
     const naArea = estado.area === "Todas" || projeto.area === estado.area;
     const naSituacao = estado.situacao === "Todas" || projeto.situacao === estado.situacao;
-    const texto = normalizar(`${projeto.nome} ${projeto.resumo}`);
+    // id e nome do repositório (ex.: "notion-hub") também entram na busca.
+    const slugRepo = (projeto.repositorio ?? "").split("/").pop();
+    const texto = normalizar(`${projeto.nome} ${projeto.resumo} ${projeto.id} ${slugRepo}`);
     const noHost = estado.hosts.size === 0
       || (projeto.roda_em ?? []).some((h) => estado.hosts.has(h));
     return naArea && naSituacao && noHost && palavras.every((palavra) => texto.includes(palavra));
