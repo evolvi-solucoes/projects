@@ -5,6 +5,7 @@ Este arquivo segue o formato Keep a Changelog e o versionamento semântico (SemV
 ## [Unreleased]
 
 ### Added
+- Projeto `notion-hub` (Sincronização do Cadastro de Empresas) em produção, com documentação completa.
 - Projeto `admissao-web` (Admissão Web) em andamento, com documentação completa.
 - Projeto `cnab` (CNAB, remessa CAIXA) em produção, com documentação completa.
 - Projeto `notion-questor-vidas` (Sincronização de Vidas) em produção, com documentação completa.
@@ -49,6 +50,7 @@ Este arquivo segue o formato Keep a Changelog e o versionamento semântico (SemV
 - Testes de borda de situação e de datas.
 
 ### Changed
+- Projetos `notion-analyst-sync`, `notion-name-sync` e `notion-cnpj-auditor` desativados: o `notion-hub` assumiu as três funções.
 - Minutos economizados por mês: Relatório NFS-e (15.000) e Criar contatos (10). Omie – lançamento de guias e CNAB ficam com 0, porque não economizam tempo da equipe.
 - Proxy nWeb volta para "em andamento": a integração do cliente está em desenvolvimento.
 - Supervisor, Relatório NFS-e, Criar contatos (Nibo), Holerites e Proxy Zen apontam para o repositório real e mostram a documentação completa. O `id` segue o nome do repositório.
