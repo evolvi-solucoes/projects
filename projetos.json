@@ -1,6 +1,6 @@
 {
   "organizacao": "evolvi-solucoes",
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-12-21",
   "areas": ["Financeiro", "Fiscal", "Departamento Pessoal", "Integração", "Infraestrutura", "Gestão", "Sucesso do Cliente", "Contábil"],
   "projetos": [
     {
@@ -275,13 +275,13 @@
       "repositorio": "https://github.com/evolvi-solucoes/notion-analyst-sync",
       "resumo": "Mantém o analista responsável de cada departamento igual no Notion e no Nibo. O cadastro da equipe manda, e o Nibo reflete a escolha.",
       "area": "Integração",
-      "situacao": "producao",
+      "situacao": "desativado",
       "execucao": "A definir",
       "roda_em": ["cloudflare"],
       "minutos_mes": 375,
       "documentacao": "completa",
       "publicado": true,
-      "atualizado_em": "2026-11-12"
+      "atualizado_em": "2026-12-21"
     },
     {
       "id": "notion-cnpj-auditor",
@@ -289,13 +289,13 @@
       "repositorio": "https://github.com/evolvi-solucoes/notion-cnpj-auditor",
       "resumo": "Mantém os dados cadastrais das empresas clientes iguais aos da Receita Federal. O cadastro deixa de ficar desatualizado após alterações contratuais.",
       "area": "Integração",
-      "situacao": "producao",
+      "situacao": "desativado",
       "execucao": "A definir",
       "roda_em": ["cloudflare"],
       "minutos_mes": 375,
       "documentacao": "completa",
       "publicado": true,
-      "atualizado_em": "2026-11-12"
+      "atualizado_em": "2026-12-21"
     },
     {
       "id": "notion-name-sync",
@@ -303,13 +303,27 @@
       "repositorio": "https://github.com/evolvi-solucoes/notion-name-sync",
       "resumo": "Mantém o nome de cada empresa igual nos cadastros auxiliares, na Omie e no Nibo. A equipe vê o mesmo nome em todo sistema.",
       "area": "Integração",
-      "situacao": "producao",
+      "situacao": "desativado",
       "execucao": "A definir",
       "roda_em": ["cloudflare"],
       "minutos_mes": 375,
       "documentacao": "completa",
       "publicado": true,
-      "atualizado_em": "2026-11-12"
+      "atualizado_em": "2026-12-21"
+    },
+    {
+      "id": "notion-hub",
+      "nome": "Sincronização do Cadastro de Empresas (Notion Hub)",
+      "repositorio": "https://github.com/evolvi-solucoes/notion-hub",
+      "resumo": "Mantém o cadastro de cada empresa igual em todos os sistemas do escritório, com o Notion como fonte da verdade. Atualiza responsáveis, nomes e dados da Receita.",
+      "area": "Integração",
+      "situacao": "producao",
+      "execucao": "Serviço",
+      "roda_em": ["cloudflare"],
+      "minutos_mes": null,
+      "documentacao": "completa",
+      "publicado": true,
+      "atualizado_em": "2026-12-21"
     },
     {
       "id": "omie-nibo-envio",
