@@ -5,6 +5,7 @@ Este arquivo segue o formato Keep a Changelog e o versionamento semântico (SemV
 ## [Unreleased]
 
 ### Added
+- Projeto `matriz-transicao` (Matriz de Transição) em andamento, com documentação completa.
 - Projeto `digisac-alertas-atendimento` (Alertas de Atendimento Digisac) em produção, com documentação completa.
 - Projeto `notion-hub` (Sincronização do Cadastro de Empresas) em produção, com documentação completa.
 - Projeto `admissao-web` (Admissão Web) em andamento, com documentação completa.
