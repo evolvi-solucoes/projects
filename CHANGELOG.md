@@ -5,6 +5,7 @@ Este arquivo segue o formato Keep a Changelog e o versionamento semântico (SemV
 ## [Unreleased]
 
 ### Added
+- Projeto `digisac-alertas-atendimento` (Alertas de Atendimento Digisac) em produção, com documentação completa.
 - Projeto `notion-hub` (Sincronização do Cadastro de Empresas) em produção, com documentação completa.
 - Projeto `admissao-web` (Admissão Web) em andamento, com documentação completa.
 - Projeto `cnab` (CNAB, remessa CAIXA) em produção, com documentação completa.
