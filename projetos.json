@@ -622,6 +622,20 @@
       "documentacao": "completa",
       "publicado": true,
       "atualizado_em": "2026-12-22"
+    },
+    {
+      "id": "matriz-transicao",
+      "nome": "Matriz de Transição",
+      "repositorio": "https://github.com/evolvi-solucoes/matriz-transicao",
+      "resumo": "O cliente envia à ConPlus os documentos da transição contábil por um link próprio, e a equipe acompanha, confere e baixa tudo num painel único. A equipe recebe avisos dos envios e cobra da contabilidade anterior, por e-mail, os documentos faltantes e em atraso.",
+      "area": "Sucesso do Cliente",
+      "situacao": "andamento",
+      "execucao": "Serviço",
+      "roda_em": ["cloudflare"],
+      "minutos_mes": null,
+      "documentacao": "completa",
+      "publicado": true,
+      "atualizado_em": "2026-12-22"
     }
   ]
 }
