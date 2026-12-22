@@ -1,6 +1,6 @@
 {
   "organizacao": "evolvi-solucoes",
-  "atualizado_em": "2026-12-21",
+  "atualizado_em": "2026-12-22",
   "areas": ["Financeiro", "Fiscal", "Departamento Pessoal", "Integração", "Infraestrutura", "Gestão", "Sucesso do Cliente", "Contábil"],
   "projetos": [
     {
@@ -609,6 +609,19 @@
       "documentacao": "completa",
       "publicado": true,
       "atualizado_em": "2026-11-26"
+    },
+    {
+      "id": "digisac-alertas-atendimento",
+      "nome": "Alertas de Atendimento Digisac",
+      "repositorio": "https://github.com/evolvi-solucoes/digisac-alertas-atendimento",
+      "resumo": "Avisa a equipe, na tela e no Slack, quando um cliente manda mensagem ou fica sem resposta no Digisac. Evita que atendimentos fiquem esquecidos.",
+      "area": "Sucesso do Cliente",
+      "situacao": "producao",
+      "execucao": "Serviço",
+      "roda_em": ["servidor"],
+      "documentacao": "completa",
+      "publicado": true,
+      "atualizado_em": "2026-12-22"
     }
   ]
 }
