@@ -1,6 +1,6 @@
 {
   "organizacao": "evolvi-solucoes",
-  "atualizado_em": "2026-12-22",
+  "atualizado_em": "2026-12-23",
   "areas": ["Financeiro", "Fiscal", "Departamento Pessoal", "Integração", "Infraestrutura", "Gestão", "Sucesso do Cliente", "Contábil"],
   "projetos": [
     {
@@ -636,6 +636,21 @@
       "documentacao": "completa",
       "publicado": true,
       "atualizado_em": "2026-12-22"
+    },
+    {
+      "id": "auditoria-maquinas",
+      "nome": "Auditoria de Máquinas",
+      "repositorio": "https://github.com/evolvi-solucoes/auditoria-maquinas",
+      "resumo": "Avisa o TI quando um computador do escritório sai da rede sem um desligamento normal. A equipe descobre o problema na hora e age rápido.",
+      "area": "Infraestrutura",
+      "situacao": "andamento",
+      "execucao": "Serviço",
+      "roda_em": ["local"],
+      "minutos_mes": null,
+      "documentacao": "completa",
+      "publicado": true,
+      "iniciado_em": "2026-12-08",
+      "atualizado_em": "2026-12-23"
     }
   ]
 }
