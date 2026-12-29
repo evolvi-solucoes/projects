@@ -1,6 +1,6 @@
 {
   "organizacao": "evolvi-solucoes",
-  "atualizado_em": "2026-12-23",
+  "atualizado_em": "2026-12-29",
   "areas": ["Financeiro", "Fiscal", "Departamento Pessoal", "Integração", "Infraestrutura", "Gestão", "Sucesso do Cliente", "Contábil"],
   "projetos": [
     {
@@ -665,6 +665,20 @@
       "documentacao": "completa",
       "publicado": true,
       "atualizado_em": "2026-12-23"
+    },
+    {
+      "id": "notas-pjf",
+      "nome": "Notas PJF",
+      "repositorio": "https://github.com/evolvi-solucoes/Notas-PJF",
+      "resumo": "Aceita as notas de serviço recebidas e guarda as notas emitidas e os livros fiscais dos clientes de Juiz de Fora. Todo dia, depois do dia 5, aceita as notas novas e avisa o analista responsável.",
+      "area": "Fiscal",
+      "situacao": "producao",
+      "execucao": "Tarefa agendada",
+      "roda_em": ["servidor"],
+      "minutos_mes": 5712,
+      "documentacao": "completa",
+      "publicado": true,
+      "atualizado_em": "2026-12-29"
     }
   ]
 }
