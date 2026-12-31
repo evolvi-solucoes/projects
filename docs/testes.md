@@ -55,6 +55,7 @@ Data: 10/11/2026. Navegador: Chromium do painel do Claude, em 375 px de largura.
 | 1ª | 7 casos passaram. 7 falharam: `campos-vazios`, `campos-ausentes`, `texto-longo`, `acentos`, `id-duplicado`, `area-fora-da-lista` e `valores-estranhos`. |
 | 2ª, depois das correções | 14 casos passaram. A lista real mostrou 16 de 16 automações, sem aviso no console. |
 | 3ª, 11/11/2026, com situação e datas | 17 casos passaram. A lista real mostrou 16 de 16 projetos "Em produção", sem aviso no console. |
+| 4ª, 31/12/2026, com o design system atualizado | 17 casos com o mesmo resultado antes e depois da mudança, em quadros de 375 px. |
 
 ## Teste de rollback
 

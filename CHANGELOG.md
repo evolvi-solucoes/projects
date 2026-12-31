@@ -4,6 +4,9 @@ Este arquivo segue o formato Keep a Changelog e o versionamento semântico (SemV
 
 ## [Unreleased]
 
+### Changed
+- A página segue a versão de 31/12/2026 do design system Evolvi: sem manchas nem texto em gradiente, cartões planos, filtros em botões, campo de busca com rótulo, rodapé em tinta e logos atualizados.
+
 ### Added
 - Projeto `notas-pjf` (Notas PJF) em produção, com documentação completa.
 - Projeto `lancamentos` (Lançamentos de extratos) em andamento, com documentação completa.
