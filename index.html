@@ -13,7 +13,7 @@
     <div class="conteudo nav-interno">
       <a class="logo" href="https://github.com/evolvi-solucoes" rel="noopener" aria-label="Evolvi Soluções">
         <img class="logo-claro" src="assets/evolvi-logo.svg" alt="Evolvi" width="116" height="35">
-        <img class="logo-escuro" src="assets/evolvi-logo-colored-white.svg" alt="" width="116" height="35">
+        <img class="logo-escuro" src="assets/evolvi-logo-white.svg" alt="" width="116" height="35">
       </a>
       <span class="selo-nav">Portfólio</span>
     </div>
@@ -22,20 +22,20 @@
   <header class="topo">
     <div class="conteudo">
       <p class="sobretitulo">Portfólio de automações</p>
-      <h1>Cada automação, <span class="destaque-gradiente">um problema a menos.</span></h1>
+      <h1>Cada automação, <span class="titulo-suave">um problema a menos.</span></h1>
       <p class="descricao">Explore o que a Evolvi já colocou para rodar. Cada item leva ao repositório e diz qual problema a automação resolve.</p>
       <p class="contagem" id="contagem" aria-live="polite"></p>
     </div>
   </header>
 
-  <section class="conteudo faixa-tinta-externa" aria-label="Números do portfólio">
+  <section class="conteudo" aria-label="Números do portfólio">
     <dl class="faixa-tinta" id="estatisticas"></dl>
   </section>
 
   <main class="conteudo">
     <div class="filtros">
       <label class="busca">
-        <span class="visualmente-oculto">Buscar automação</span>
+        <span class="busca-rotulo">Buscar automação</span>
         <input id="busca" type="search" placeholder="Buscar por nome ou resumo" autocomplete="off">
       </label>
       <div class="pills" id="pills" role="group" aria-label="Filtros"></div>
@@ -46,9 +46,13 @@
     <p class="erro" id="erro" hidden>Não foi possível carregar a lista de automações.</p>
   </main>
 
-  <footer class="rodape conteudo">
-    <p>Os projetos seguem o padrão de documentação: README, CHANGELOG, PDD, SDD, runbook e ADR.</p>
-    <p id="atualizado"></p>
+  <footer class="rodape">
+    <div class="conteudo">
+      <img src="assets/evolvi-logo-white.svg" alt="Evolvi" width="107" height="32">
+      <p>Eficiência · produtividade · privacidade</p>
+      <p>Os projetos seguem o padrão de documentação: README, CHANGELOG, PDD, SDD, runbook e ADR.</p>
+      <p id="atualizado"></p>
+    </div>
   </footer>
 
   <script src="app.js"></script>
