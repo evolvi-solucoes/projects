@@ -1,24 +1,24 @@
-/* Evolvi design system — tokens do artefato "Evolvi" (sincronizado em 31/12/2026).
-   Fontes: Plus Jakarta Sans (UI) e JetBrains Mono (dados), as mesmas do sistema.
+/* Evolvi design system — tokens do artefato "Evolvi" (sincronizado em 01/01/2027).
+   Fontes: Figtree (UI) e JetBrains Mono (dados), as mesmas do sistema.
    Espaços: 4, 8, 12, 16, 24, 32, 48, 64 e 96 px. Raios: 8 (controles),
    12 (cartões) e pílula só em selos. */
-@import url("https://cdn.jsdelivr.net/npm/@fontsource-variable/plus-jakarta-sans@5/index.css");
+@import url("https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@5/index.css");
 @import url("https://cdn.jsdelivr.net/npm/@fontsource-variable/jetbrains-mono@5/index.css");
 
 :root {
-  --fonte: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fonte: "Figtree Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --fonte-mono: "JetBrains Mono Variable", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
-  --fundo: #fbfdfe;
-  --superficie: #f1f6fa;
+  --fundo: #fdfcfc;
+  --superficie: #f4f2f3;
   --elevado: #ffffff;
-  --suave: #eff3f7;
-  --secundario: #e2e9f0;
-  --texto: #0e2a3d;
-  --texto-corpo: #3e5365;
-  --texto-suave: #586e81;
-  --borda: #e2e9f0;
-  --borda-forte: #7c8fa0;
+  --suave: #f4f2f3;
+  --secundario: #e8e6e7;
+  --texto: #373435;
+  --texto-corpo: #555153;
+  --texto-suave: #6f6a6c;
+  --borda: #e8e6e7;
+  --borda-forte: #8a8587;
   --destaque: #1572b6;
   --sobre-destaque: #ffffff;
   --anel: rgb(21 114 182 / 0.5);
@@ -32,6 +32,11 @@
   --info-ponto: #1e8ad8;
   --info-fundo: #ecf6fe;
 
+  --painel: linear-gradient(225deg, #1572b6 0%, #0f7a78 100%);
+  --painel-suave: #ffffff;
+  --rodape: #1f1d1e;
+  --rodape-texto: #aaa5a7;
+
   --raio: 12px;
   --raio-controle: 8px;
   color-scheme: light;
@@ -39,18 +44,18 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --fundo: #081a26;
-    --superficie: #0e2a3d;
-    --elevado: #0e2a3d;
-    --suave: #18303f;
-    --secundario: #18303f;
-    --texto: #f7fafc;
-    --texto-corpo: #c9d5e0;
-    --texto-suave: #a6b7c7;
+    --fundo: #1b191a;
+    --superficie: #2a2828;
+    --elevado: #2a2828;
+    --suave: #373435;
+    --secundario: #373435;
+    --texto: #fbfafa;
+    --texto-corpo: #d9d6d7;
+    --texto-suave: #aaa5a7;
     --borda: rgb(255 255 255 / 0.1);
     --borda-forte: rgb(255 255 255 / 0.22);
     --destaque: #3da2eb;
-    --sobre-destaque: #081a26;
+    --sobre-destaque: #1b191a;
     --anel: rgb(61 162 235 / 0.5);
     --ok: #6ef7b9;
     --ok-ponto: #34f092;
@@ -60,23 +65,26 @@
     --info: #a9d7f8;
     --info-ponto: #3da2eb;
     --info-fundo: rgb(61 162 235 / 0.16);
+    --painel: #2a2828;
+    --painel-suave: #aaa5a7;
+    --rodape: #2a2828;
     color-scheme: dark;
   }
 }
 
 :root[data-theme="dark"] {
-  --fundo: #081a26;
-  --superficie: #0e2a3d;
-  --elevado: #0e2a3d;
-  --suave: #18303f;
-  --secundario: #18303f;
-  --texto: #f7fafc;
-  --texto-corpo: #c9d5e0;
-  --texto-suave: #a6b7c7;
+  --fundo: #1b191a;
+  --superficie: #2a2828;
+  --elevado: #2a2828;
+  --suave: #373435;
+  --secundario: #373435;
+  --texto: #fbfafa;
+  --texto-corpo: #d9d6d7;
+  --texto-suave: #aaa5a7;
   --borda: rgb(255 255 255 / 0.1);
   --borda-forte: rgb(255 255 255 / 0.22);
   --destaque: #3da2eb;
-  --sobre-destaque: #081a26;
+  --sobre-destaque: #1b191a;
   --anel: rgb(61 162 235 / 0.5);
   --ok: #6ef7b9;
   --ok-ponto: #34f092;
@@ -86,6 +94,9 @@
   --info: #a9d7f8;
   --info-ponto: #3da2eb;
   --info-fundo: rgb(61 162 235 / 0.16);
+  --painel: #2a2828;
+  --painel-suave: #aaa5a7;
+  --rodape: #2a2828;
   color-scheme: dark;
 }
 
@@ -103,7 +114,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-::selection { background: rgb(110 247 185 / 0.55); color: #0e2a3d; }
+::selection { background: rgb(110 247 185 / 0.55); color: #373435; }
 
 .conteudo {
   max-width: 1200px;
@@ -198,7 +209,7 @@ h1 {
   margin: 0;
   padding: 32px 16px;
   border-radius: var(--raio);
-  background: linear-gradient(160deg, #16384e 0%, #0e2a3d 60%, #081a26 100%);
+  background: var(--painel);
   color: #ffffff;
 }
 
@@ -222,7 +233,7 @@ h1 {
   font-variant-numeric: tabular-nums;
 }
 
-.estatistica dt { color: #a6b7c7; }
+.estatistica dt { color: var(--painel-suave); }
 
 /* body-lg */
 .descricao {
@@ -245,7 +256,7 @@ h1 {
 }
 
 /* input: 40px, rótulo visível acima */
-.busca { display: flex; flex-direction: column; gap: 4px; }
+.busca { display: flex; flex-direction: column; gap: 8px; }
 .busca-rotulo { color: var(--texto); font-weight: 600; }
 
 .busca input {
@@ -332,7 +343,7 @@ h1 {
   align-items: center;
   gap: 8px;
   height: 24px;
-  padding: 0 12px;
+  padding: 0 8px;
   border-radius: 9999px;
   font-size: 12px;
   font-weight: 600;
@@ -377,8 +388,8 @@ h1 {
 .rodape {
   margin-top: 64px;
   padding: 48px 0;
-  background: #081a26;
-  color: #a6b7c7;
+  background: var(--rodape);
+  color: var(--rodape-texto);
   border-top: 1px solid rgb(255 255 255 / 0.1);
 }
 .rodape img { display: block; height: 32px; width: auto; margin-bottom: 16px; }
@@ -440,7 +451,7 @@ h1 {
   border: 1px solid var(--borda);
   border-radius: var(--raio);
   background: var(--elevado);
-  box-shadow: 0 6px 16px rgb(14 42 61 / 0.08), 0 2px 4px rgb(14 42 61 / 0.05);
+  box-shadow: 0 6px 16px rgb(55 52 53 / 0.08), 0 2px 4px rgb(55 52 53 / 0.05);
 }
 .pill-raiz.aberta .pill-lista { display: block; }
 
