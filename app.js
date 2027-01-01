@@ -393,6 +393,31 @@ async function iniciar() {
   }
 }
 
+// Sem escolha guardada a página segue o tema do sistema.
+const temaDoSistema = window.matchMedia("(prefers-color-scheme: dark)");
+const botaoTema = document.getElementById("tema");
+
+function temaAtual() {
+  return document.documentElement.dataset.theme
+    ?? (temaDoSistema.matches ? "dark" : "light");
+}
+
+function rotularBotaoTema() {
+  const rotulo = temaAtual() === "dark" ? "Usar tema claro" : "Usar tema escuro";
+  botaoTema.setAttribute("aria-label", rotulo);
+  botaoTema.title = rotulo;
+}
+
+botaoTema.addEventListener("click", () => {
+  const tema = temaAtual() === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = tema;
+  // Com o armazenamento bloqueado, a troca vale só para esta visita.
+  try { localStorage.setItem("tema", tema); } catch {}
+  rotularBotaoTema();
+});
+temaDoSistema.addEventListener("change", rotularBotaoTema);
+rotularBotaoTema();
+
 document.getElementById("busca").addEventListener("input", (evento) => {
   estado.busca = evento.target.value;
   desenharLista();

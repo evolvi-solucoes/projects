@@ -171,6 +171,42 @@ body {
   font-weight: 600;
 }
 
+.nav-acoes { display: flex; align-items: center; gap: 12px; }
+
+/* botão de ícone (ghost, 40px): mostra o tema para o qual vai mudar */
+.botao-tema {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--raio-controle);
+  background: transparent;
+  color: var(--texto);
+  cursor: pointer;
+}
+.botao-tema:hover { background: var(--suave); }
+.botao-tema:active { transform: translateY(1px); }
+.botao-tema:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--anel); }
+.botao-tema svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.botao-tema .icone-sol { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .botao-tema .icone-lua { display: none; }
+  :root:not([data-theme="light"]) .botao-tema .icone-sol { display: block; }
+}
+:root[data-theme="dark"] .botao-tema .icone-lua { display: none; }
+:root[data-theme="dark"] .botao-tema .icone-sol { display: block; }
+
 /* hero-band: plano, título em duas partes (a segunda em tom suave) */
 .topo { padding: 64px 0 48px; }
 
