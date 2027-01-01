@@ -4,6 +4,9 @@ Este arquivo segue o formato Keep a Changelog e o versionamento semântico (SemV
 
 ## [Unreleased]
 
+### Added
+- Botão no topo para alternar entre tema claro e escuro. A escolha fica guardada no navegador.
+
 ### Changed
 - A página segue a versão atual do design system Evolvi: fonte Figtree, neutros em grafite, tema escuro plano, painel de números em azul e verde no tema claro, sem manchas nem texto em gradiente, cartões planos, filtros em botões, campo de busca com rótulo, rodapé e logos atualizados.
 
